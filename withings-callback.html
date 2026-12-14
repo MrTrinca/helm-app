@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Helm — connecting Withings</title><meta name="robots" content="noindex"></head>
+<body style="font:16px -apple-system,sans-serif;margin:40px;text-align:center">
+<p>Returning to Helm…</p><p><a id="open" href="#">Open Helm</a></p>
+<script>
+  // Forwards the OAuth response (code and state) to the Helm app. Nothing is stored or sent anywhere else.
+  var target = "helm://withings-callback" + location.search;
+  document.getElementById("open").href = target;
+  location.replace(target);
+</script>
+</body></html>
